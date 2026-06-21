@@ -1,15 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>To-do List - Refatorando</title>
-        <link rel="icon"
-            href="https://cache.refatorando.com/wp-content/uploads/2023/05/Favicon_Refatorando-1-100x100.png"
-            type="image/x-icon">
+        <link rel="icon" href="https://cache.refatorando.com/wp-content/uploads/2023/05/Favicon_Refatorando-1-100x100.png" type="image/x-icon">
         <link rel="stylesheet" href="public/css/styles.css">
     </head>
-    <body class="">
+    <body>
+       <main class="container">
         
+            <header class="head">
+                <h1 class="head-text">To-Do-List</h1>
+                <a href="#" class="darkmode-toggle" aria-label="Alternar modo escuro"></a>
+            </header>
+
+            <div class="todo-input">
+                <input type="search" placeholder="Digite o to-do aqui..." class="search">
+            </div>
+
+            <section class="todo-items">
+                <ul class="todo-list" style="list-style: none; padding: 0; margin: 0;">
+                    <li class="items">
+                        <label>
+                            <input type="checkbox">
+                            <span>Ler a bíblia</span>
+                        </label>
+                    </li>
+
+                    <li class="items">
+                        <label>
+                            <input type="checkbox">
+                            <span>Orar</span>
+                        </label>
+                    </li>
+
+                    <li class="items">
+                        <label>
+                            <input type="checkbox">
+                            <span>Passar tempo com a esposa</span>
+                        </label>
+                    </li>
+
+                    <li class="items">
+                        <label>
+                            <input type="checkbox">
+                            <span>Estudar javascript</span>
+                        </label>
+                    </li>
+
+                    <li class="items">
+                        <label>
+                            <input type="checkbox">
+                            <span>Estudar typescript</span>
+                        </label>
+                    </li>
+                </ul>
+
+                <footer class="footer">
+                    <p class="footer-text">4 itens restantes</p>
+                    <nav class="footer-filters" aria-label="Filtros da lista">
+                        <a href="#footer-filters" class="footer-options">Todos</a>
+                        <a href="#footer-filters" class="footer-options">Ativos</a>
+                        <a href="#footer-filters" class="footer-options">Concluidos</a>
+                    </nav>
+                    <a href="#footer-filters" class="fullclear">Limpeza completa</a>
+                </footer>
+            </section>
+            
+       </main>
     </body>
 </html>
